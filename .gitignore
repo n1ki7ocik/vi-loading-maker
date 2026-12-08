@@ -1,0 +1,41 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# User assets, custom faces, and rendered videos (never commit)
+assets/textures/*
+!assets/textures/.gitkeep
+assets/gfx/*
+!assets/gfx/.gitkeep
+assets/audio/*
+!assets/audio/.gitkeep
+custom/*
+!custom/.gitkeep
+output/*
+!output/.gitkeep
+
+# Temporary ffmpeg 2-pass logs & media safety net
+ffmpeg2pass*
+*.mp4
+*.mkv
+*.mov
+*.mp3
+*.wav
+*.m4a
+*.ogg
+*.gfx
+*.dds
+*.rpf
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
